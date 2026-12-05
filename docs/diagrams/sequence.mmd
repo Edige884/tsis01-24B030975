@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor V as Visitor
+    participant UI as Browser interface
+    participant LC as Language and theme controller
+    participant D as Translation dictionary
+    V->>UI: Open portfolio
+    UI->>LC: Initialize default language (en)
+    LC->>D: Read English strings
+    D-->>LC: Content and metadata
+    LC-->>UI: Set English content and html lang
+    V->>UI: Select KK, RU or EN
+    UI->>LC: Request selected language
+    LC->>D: Read selected language strings
+    D-->>LC: Translated content and metadata
+    LC-->>UI: Update text, metadata, lang and control state
+    UI-->>V: Display translated page at current section
+    V->>UI: Toggle theme
+    UI->>LC: Request theme change
+    LC-->>UI: Update theme state and control label
+    UI-->>V: Display selected theme

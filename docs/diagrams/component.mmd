@@ -1,0 +1,15 @@
+flowchart LR
+    V[Visitor] --> B[Web browser]
+    subgraph Host[InfinityFree static hosting]
+        H[index.html - semantic structure]
+        C[styles.css - responsive layout and theme variables]
+        A[app.js - language and theme controller]
+        T[translations.js - KK RU EN dictionary]
+    end
+    B -->|HTTPS requests| H
+    H -->|Loads| C
+    H -->|Loads| T
+    H -->|Loads| A
+    A -->|Reads| T
+    A -->|Updates DOM and metadata| H
+    B -->|HTTPS external link| G[GitHub profile]

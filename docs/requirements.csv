@@ -7,6 +7,7 @@ FR-05,FR,,Visitor can explore academic projects and technical skills,high,1
 FR-06,FR,,Visitor can read future study and career plans,medium,1
 FR-07,FR,,Visitor can access professional contact links,high,1
 FR-08,FR,,Visitor can read the website privacy statement,high,1
+FR-09,FR,,Visitor can switch between Light Lavender and Dark Lavender themes,medium,2
 NFR-01,NFR,,Website includes a viewport meta tag and has no horizontal scrolling at 375px width,high,2
 NFR-02,NFR,,Navigation and language controls are clearly identifiable,high,2
 NFR-03,NFR,,"Website supports keyboard navigation, UTF-8 encoding, meaningful translated page titles and alternative text for every image",high,2
@@ -14,6 +15,7 @@ NFR-04,NFR,,"Public content is truthful, respects asset licensing and contains n
 NFR-05,NFR,,All public URLs and assets use HTTPS and no credentials are exposed in files or Git history,high,2
 NFR-06,NFR,,"All required assets load successfully without broken links, missing files or unnecessary dependencies",medium,2
 NFR-07,NFR,,Source code uses organized files with translations separated from presentation,medium,2
+NFR-08,NFR,,Both themes provide readable contrast and respect reduced-motion preferences,high,2
 US-01,US,FR-01,As a visitor I want to choose my preferred language,high,1
 US-02,US,FR-02,As a visitor I want to navigate easily between sections,high,1
 US-03,US,FR-03,As an instructor I want to review the student's academic background,high,1
@@ -22,6 +24,7 @@ US-05,US,FR-05,As a potential employer I want to explore academic projects,high,
 US-06,US,FR-06,As a visitor I want to understand the student's career goals,medium,1
 US-07,US,FR-07,As a professional contact I want to access a safe contact method,high,1
 US-08,US,FR-08,As a privacy-conscious visitor I want to understand the website privacy practices,high,1
+US-09,US,FR-09,As a visitor I want to choose a comfortable visual theme,medium,2
 AC-01,AC,US-01,"Given the website is open, When I select KK, RU or EN, Then all essential content, navigation, buttons, page metadata and the HTML language attribute match my selection",high,1
 AC-02,AC,US-02,"Given the navigation is available, When I select a section, Then the corresponding section with the required data-section marker becomes visible",high,1
 AC-03,AC,US-03,"Given the website is open, When I view education and subjects, Then KBTU, major, previous high school and selected completed subjects are displayed",high,1
@@ -30,3 +33,4 @@ AC-05,AC,US-05,"Given the projects section is available, When I open it, Then pr
 AC-06,AC,US-06,"Given the website is open, When I navigate to future plans, Then study and career goals are displayed",medium,1
 AC-07,AC,US-07,"Given the contact section is available, When I select a professional link, Then the intended HTTPS destination opens",high,1
 AC-08,AC,US-08,"Given the website is open, When I navigate to privacy, Then a clear privacy statement is displayed",high,1
+AC-09,AC,US-09,"Given the website is open, When I activate the theme control, Then the theme changes without changing the selected language or content",medium,2

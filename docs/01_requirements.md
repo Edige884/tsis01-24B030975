@@ -19,7 +19,7 @@ The project is a responsive personal portfolio website containing eight sections
 
 The website will provide complete Kazakh, Russian and English translations, accessible navigation and professional contact links.
 
-Functional requirements FR-01 to FR-08, non-functional requirements NFR-01 to NFR-07, user stories and acceptance criteria are defined in requirements.csv.
+Functional requirements FR-01 to FR-09, non-functional requirements NFR-01 to NFR-08, user stories and acceptance criteria are defined in requirements.csv.
 
 ## Constraints
 
@@ -126,3 +126,16 @@ privacy, security, maintainability and testing traceability.
 
 Existing requirement IDs and the two planned iterations
 were preserved.
+
+## Design-stage requirements extension
+
+The student selected a Lavender Minimalism visual identity
+with a light default theme and an optional dark theme.
+
+FR-09, NFR-08, US-09 and AC-09 were added during the design
+stage to cover theme switching, visual contrast and
+reduced-motion accessibility.
+
+These improvements are assigned to Iteration 2.
+The original requirements and acceptance criteria
+remain unchanged.

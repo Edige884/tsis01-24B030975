@@ -25,7 +25,27 @@ The requirements baseline is ready for the design stage and subsequent demonstra
 
 ## 02 Design
 
-To be documented after the design stage.
+Date: 2026-12-05
+Status: Completed - self-reviewed.
+
+Review:
+- Sitemap and UML diagrams prepared.
+- Desktop and mobile wireframes prepared.
+- Static website architecture defined.
+- Multilingual switching mechanism designed.
+- Visual identity and design trade-offs documented.
+
+Decisions:
+- Adopt Lavender Minimalism as the visual identity.
+- Provide Light Lavender and Dark Lavender themes.
+- Use Georgia headings and system body fonts.
+- Add subtle animations with reduced-motion support.
+- Use original geometric decorative elements.
+- Extend the requirements baseline with theme switching.
+
+Outcome:
+The student approved the revised visual concept.
+The design is ready for implementation and demonstration.
 
 ## 03 Prototype
 
