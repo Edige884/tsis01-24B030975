@@ -9,6 +9,7 @@ export const translations = {
     skip: "Skip to main content",
     header: {
       menuOpen: "Open navigation menu",
+      menuClose: "Close navigation menu",
       navLabel: "Main navigation",
       langLabel: "Language",
       themeLight: "Switch to dark theme",
@@ -130,6 +131,7 @@ export const translations = {
     skip: "Негізгі мазмұнға өту",
     header: {
       menuOpen: "Навигация мәзірін ашу",
+      menuClose: "Навигация мәзірін жабу",
       navLabel: "Негізгі навигация",
       langLabel: "Тіл",
       themeLight: "Қараңғы тақырыпқа ауысу",
@@ -251,6 +253,7 @@ export const translations = {
     skip: "Перейти к основному содержанию",
     header: {
       menuOpen: "Открыть меню навигации",
+      menuClose: "Закрыть меню навигации",
       navLabel: "Основная навигация",
       langLabel: "Язык",
       themeLight: "Переключить на тёмную тему",

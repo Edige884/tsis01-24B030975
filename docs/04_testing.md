@@ -41,3 +41,80 @@ Evidence:
 - docs/evidence/17_header_reference_en.png
 
 Status: Open. Correction and regression testing required.
+
+### IMP-04 - Repeatable scroll reveal animations
+
+Date: 2026-12-06
+Environment: Safari, macOS, local website.
+
+Expected result:
+Reveal animations replay when the visitor scrolls
+back up and subsequently returns to a section.
+
+Actual result:
+Elements animate only during their first appearance.
+
+Root cause:
+The IntersectionObserver stops observing elements
+after their initial appearance.
+
+Proposed improvement:
+Continue observing reveal elements and reset their
+animation state when they leave the viewport below.
+Preserve reduced-motion accessibility.
+
+Status: Open. Implementation and regression testing required.
+
+## Debugging and regression testing
+
+Date: 2026-12-06
+Environment: macOS, Safari, local HTTP server.
+Tester: Student.
+
+### BUG-01 - Header layout correction
+
+Correction:
+The header layout was updated to maintain consistent
+positioning of language and theme controls across
+Kazakh, Russian and English.
+
+Actual result:
+The student verified the corrected layout in all
+three language versions.
+
+Result: PASS
+Status: Closed.
+
+Evidence:
+- docs/evidence/19_header_fixed_kk.png
+- docs/evidence/20_header_fixed_ru.png
+- docs/evidence/21_header_fixed_en.png
+
+### IMP-04 - Repeatable scroll animations
+
+Correction:
+The scroll reveal mechanism was updated to allow
+animations to replay when the visitor returns to
+previously viewed content.
+
+Actual result:
+The student confirmed that animations replay during
+repeated downward scrolling.
+
+Result: PASS
+Status: Completed.
+
+Verification method: Manual scrolling test.
+
+### Theme regression check
+
+The light and dark theme functionality was checked
+after the navigation and animation corrections.
+
+Result: PASS
+
+Evidence:
+- docs/evidence/22_dark_theme_fixed.png
+
+Further mobile, accessibility, browser compatibility
+and deployed-site testing will be documented separately.

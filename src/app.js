@@ -59,10 +59,11 @@ function applyLanguage(lang) {
   });
 
   applyThemeLabel();
+  updateMenuLabel();
 }
 
 function setLanguage(lang) {
-  const activeSection = document.querySelector("section[id]:target") || getCurrentSection();
+  const activeSection = getCurrentSection();
   applyLanguage(lang);
   if (activeSection) {
     activeSection.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
@@ -94,9 +95,10 @@ function applyThemeLabel() {
   toggle.setAttribute("aria-pressed", isDark ? "true" : "false");
   const key = isDark ? "header.themeDark" : "header.themeLight";
   const label = toggle.querySelector(".theme-btn-label");
-  if (label) {
-    setText(label, lookup(currentLang, key));
-  }
+  const text = lookup(currentLang, key);
+  setText(label, text);
+  toggle.setAttribute("aria-label", text);
+  toggle.title = text;
 }
 
 function applyTheme(theme) {
@@ -110,6 +112,13 @@ function applyTheme(theme) {
 
 /* ---------- Mobile menu ---------- */
 
+function updateMenuLabel() {
+  const menu = document.querySelector('[data-testid="menu"]');
+  if (!menu) return;
+  const key = menu.getAttribute("aria-expanded") === "true" ? "header.menuClose" : "header.menuOpen";
+  menu.setAttribute("aria-label", lookup(currentLang, key));
+}
+
 function setupMobileMenu() {
   const menuBtn = document.querySelector('[data-testid="menu"]');
   const nav = document.getElementById("site-nav");
@@ -118,12 +127,14 @@ function setupMobileMenu() {
   const closeMenu = () => {
     menuBtn.setAttribute("aria-expanded", "false");
     nav.classList.remove("is-open");
+    updateMenuLabel();
   };
 
   menuBtn.addEventListener("click", () => {
     const isOpen = menuBtn.getAttribute("aria-expanded") === "true";
     menuBtn.setAttribute("aria-expanded", isOpen ? "false" : "true");
     nav.classList.toggle("is-open", !isOpen);
+    updateMenuLabel();
   });
 
   nav.addEventListener("click", (event) => {
@@ -143,20 +154,19 @@ function setupMobileMenu() {
 
 function setupReveal() {
   const items = document.querySelectorAll(".reveal");
-  if (!("IntersectionObserver" in window)) {
-    items.forEach((el) => el.classList.add("is-visible"));
-    return;
-  }
+  if (!("IntersectionObserver" in window) || prefersReducedMotion()) return;
+  html.classList.add("reveal-enabled");
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
+        } else if (entry.rootBounds && entry.boundingClientRect.top >= entry.rootBounds.bottom) {
+          entry.target.classList.remove("is-visible");
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0 }
   );
   items.forEach((el) => observer.observe(el));
 }
