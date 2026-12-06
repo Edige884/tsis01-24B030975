@@ -31,3 +31,8 @@ T-29,,regression,Repeat automated checks after refactoring,All 17 automated chec
 T-30,,accessibility,Close mobile menu using Escape,Menu closes and keyboard focus returns to menu button,Menu closed and focus restored,PASS,2026-12-06,docs/evidence/52_keyboard_focus_fixed.png,R-03 implemented
 T-31,,accessibility,Check dark theme tag contrast and Lighthouse snapshot,Improved tag contrast without changing accent tags,Corrected tag colors and Lighthouse 24/24,PASS,2026-12-06,docs/evidence/53_dark_tag_contrast_fixed.png,R-04 implemented with targeted CSS rule
 T-32,,regression,Run automated checks after AI review changes,All 17 automated checks pass,17 PASS and 0 FAIL,PASS,2026-12-06,docs/evidence/54_post_review_regression.png,Post-review regression verified
+T-33,,deployment,Verify public HTTPS connection,HTTPS and secure context,HTTPS true; secureContext true,PASS,2026-12-06,docs/evidence/58_https_verification.png,
+T-34,,regression,Execute automated checks on deployed website,17 automated checks pass,17 PASS; 0 FAIL,PASS,2026-12-06,docs/evidence/59_deployed_automated_tests.png,
+T-35,,manual,Execute manual deployment checks,All 10 manual checks pass,10 PASS; 0 FAIL,PASS,2026-12-06,docs/evidence/60_deployed_mobile_dark_ru.png,
+T-36,,usability,Independent user tests website on iPhone 15,Seven checks pass,7 PASS; 0 FAIL; positive feedback,PASS,2026-12-06,docs/evidence/61_independent_user_testing.png,
+T-37,,dependability,Verify deployed website resources,Four resources return HTTP 200,All four resources returned HTTP 200,PASS,2026-12-06,docs/evidence/62_deployed_assets.png,

@@ -118,4 +118,44 @@ No teacher approval has been recorded.
 
 ## 05 Launch
 
-To be documented after deployment.
+Date: 2026-12-06
+
+Status: Launch completed - self-reviewed.
+Final submission verification pending.
+
+Review:
+
+- Website successfully deployed to InfinityFree.
+- Public HTTPS website verified.
+- Four static website resources loaded successfully.
+- Deployed automated testing: 17/17 PASS.
+- Deployed manual testing: 10/10 PASS.
+- Independent user testing: 7/7 PASS.
+- Independent device: iPhone 15, Mobile Safari.
+- No new defects reported.
+- Total test records: 37.
+- Passed test records: 35.
+- Historical failed records: 2, both resolved.
+- Acceptance criteria coverage: 9/9.
+- Reflection completed within the required word count.
+
+Public website:
+https://yedige-portfolio.gt.tc/
+
+Decisions:
+
+- Retain the verified static website implementation.
+- Preserve the documented privacy boundaries.
+- Record remaining limitations transparently.
+- Prepare all five required submission files.
+- Create the final v1.0 release tag after verification.
+
+Outcome:
+
+The website has been deployed and tested successfully
+within the documented testing scope.
+
+The final submission package and release tag
+remain to be completed.
+
+No teacher approval has been recorded.

@@ -1,4 +1,7 @@
-URL: https://
+URL: https://yedige-portfolio.gt.tc/
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required
 Known limitations:
+- Language and theme preferences reset after reload.
+- Interactive mobile navigation requires JavaScript.
+- Website availability depends on the hosting provider.

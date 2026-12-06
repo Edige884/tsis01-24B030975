@@ -85,7 +85,7 @@ private documents or unnecessary personal data.
 
 - Source repository: current GitHub repository.
 - Vibe-coding platform: Bolt.new.
-- Final public website: pending InfinityFree deployment.
+- Final public website: https://yedige-portfolio.gt.tc/.
 - Project URLs are maintained in submission.json.
 
 ## Documentation

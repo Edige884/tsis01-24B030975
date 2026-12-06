@@ -1,17 +1,21 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/Edige884/tsis01-24B030975",
-  "release_tag": "v1.0",
-  "vibe_platform": "Bolt.new",
-  "vibe_project_url": "https://bolt.new/~/sb1-sxszotwj",
-  "languages": [
-    "kk",
-    "ru",
-    "en"
-  ],
-  "has_auth": false,
-  "known_limitations": []
+    "student_id": "24B030975",
+    "full_name": "Aitkazin Yedige",
+    "group": "Tue, 13 - 16",
+    "site_url": "https://yedige-portfolio.gt.tc/",
+    "repo_url": "https://github.com/Edige884/tsis01-24B030975",
+    "release_tag": "v1.0",
+    "vibe_platform": "Bolt.new",
+    "vibe_project_url": "https://bolt.new/~/sb1-sxszotwj",
+    "languages": [
+        "kk",
+        "ru",
+        "en"
+    ],
+    "has_auth": false,
+    "known_limitations": [
+        "Language and theme preferences reset after reload.",
+        "Interactive mobile navigation requires JavaScript.",
+        "Website availability depends on the hosting provider."
+    ]
 }

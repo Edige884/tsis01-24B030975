@@ -1,2 +1,5 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Edige884/tsis01-24B030975
+Vibe-coding platform: Bolt.new
+Vibe project: https://bolt.new/~/sb1-sxszotwj
+Public website: https://yedige-portfolio.gt.tc/
+Release: v1.0

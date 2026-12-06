@@ -1,10 +1,17 @@
-# Reflection (400-600 words)
+# Reflection
 
-## From first prompt to launch
+Developing this personal portfolio website helped me understand how software engineering principles can be applied throughout an AI-assisted development process. Instead of treating vibe coding as a method for generating a website with a single prompt, I followed a structured workflow that included requirements analysis, planning, design, implementation, testing, refactoring, code review and deployment.
 
-## What I verified
+Before generating the first prototype, I established the project scope, target audience, functional and non-functional requirements, user stories and acceptance criteria. I also prepared a prioritized backlog divided into two iterations. These activities helped me define the expected functionality and avoid unnecessary features. Privacy was an important consideration because the website would be publicly accessible. I limited the published information to relevant academic and professional content and avoided implementing unnecessary data collection or authentication.
 
-## Remaining limitations
+The initial implementation was generated using Bolt.new. However, the first version required several improvements. I selected a lavender-inspired visual identity and developed both light and dark themes. The multilingual interface was organized around a centralized translation dictionary supporting Kazakh, Russian and English. During development, I identified problems involving inconsistent navigation layouts, Russian mobile button alignment and animations that did not replay during repeated scrolling. These issues were corrected and retested.
 
-## Next improvement
+Testing was one of the most valuable parts of the project. I performed automated checks, manual functional tests, responsive layout verification, browser compatibility testing and security inspections. Accessibility testing revealed insufficient text contrast in the dark theme. After correcting the relevant CSS rules, the Lighthouse dark-theme snapshot passed all 24 automated checks. The final automated regression script passed all 17 checks both locally and on the deployed website.
 
+Agentic code review also improved my understanding of responsible AI-assisted development. I accepted three recommendations, corrected one and rejected another. The accepted recommendations improved repository documentation, removed unnecessary metadata and restored keyboard focus when closing the mobile menu. I modified the contrast recommendation to preserve the existing visual palette. I rejected persistent browser storage because it was unnecessary for the documented architecture and privacy requirements.
+
+The final website was deployed to InfinityFree using its File Manager. I verified HTTPS connectivity, language switching, navigation, theme switching, mobile responsiveness and resource availability. An independent tester using an iPhone 15 with Mobile Safari completed seven checks successfully and provided positive feedback about the responsive design, content structure, animations and color palette.
+
+Despite the successful launch, several limitations remain. Interactive features require JavaScript, language and theme preferences reset after reloading, and website availability depends on the hosting provider. Automated accessibility results also cannot guarantee complete WCAG compliance.
+
+My next improvement would be to provide accessible fallback navigation when JavaScript is disabled and expand testing across more devices and browsers. Overall, this project demonstrated that AI can accelerate development, but human verification, documented decisions, privacy awareness and systematic testing remain essential for producing reliable software.

@@ -502,3 +502,85 @@ Remaining verification:
 - Independent user testing.
 - Public HTTPS website testing.
 - Final release verification.
+
+## Independent user testing
+
+Date: 2026-12-06
+Tester: Independent user 01 (anonymous)
+Device: iPhone 15
+Browser: Mobile Safari
+Environment: Public InfinityFree HTTPS website
+
+| Test | Result |
+|---|---|
+| Public website availability | PASS |
+| Three-language switching (KK, RU, EN) | PASS |
+| Navigation across all eight sections | PASS |
+| Light and dark theme switching | PASS |
+| Mobile menu functionality | PASS |
+| GitHub profile link | PASS |
+| Navigation usability and text readability | PASS |
+
+### Results
+
+- Total checks: 7
+- Passed: 7
+- Failed: 0
+- Defects reported: 0
+
+### User feedback
+
+The independent tester provided positive feedback
+on the website's responsive design and adaptation
+to mobile devices.
+
+The tester appreciated the availability of both
+light and dark themes, the clear portfolio structure,
+concise content and inclusion of relevant information.
+
+The animations were described as visually pleasant,
+and the selected color palette was positively received.
+
+This feedback is an English paraphrase of the
+original verbal feedback reported by the student.
+
+### Conclusion
+
+The independent user testing confirmed that the
+deployed website was functional and convenient
+to use on the tested mobile device.
+
+No additional defects or requests for changes
+were reported.
+
+Evidence:
+- docs/evidence/61_independent_user_testing.png
+
+The tester's personal information was omitted
+to respect privacy.
+
+## Final deployed website testing
+
+Date: 2026-12-06
+Environment: Public InfinityFree HTTPS website.
+
+- HTTPS verification: PASS.
+- Automated regression: 17/17 PASS.
+- Manual deployment testing: 10/10 PASS.
+- Independent user testing: 7/7 PASS.
+- Static resource loading: 4/4 PASS.
+
+Final test record summary:
+- Total records: 37.
+- PASS: 35.
+- Historical FAIL: 2.
+- Acceptance criteria coverage: 9/9.
+
+Both historical failures were corrected and retested.
+
+No new defects were reported during deployment testing.
+The results apply to the documented test environments
+and do not establish complete security or WCAG compliance.
+
+Source files are backed up in the Git repository.
+No application authentication or input forms are implemented.
