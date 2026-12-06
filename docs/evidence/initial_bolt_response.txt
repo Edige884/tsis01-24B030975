@@ -1,0 +1,38 @@
+I'll build the static portfolio. First, let me check the existing project setup.
+
+I'll build the four deployable files now, then verify with a build. Starting with the HTML structure.
+
+Now the stylesheet with the lavender theme system.
+
+Now the translations file with all three languages.
+
+Now the app logic for language and theme switching.
+
+Starter files removed. Now verifying the site builds.
+
+Build passes. Let me fix a small spacing inconsistency I spotted in the tinted section headings.
+
+The portfolio is built and working. Here's a summary of what was created:
+
+**Files created**
+- `index.html` — the full page with all eight sections, each carrying its required marker (`data-section="intro"`, `education`, `subjects`, `activities`, `projects`, `plans`, `contact`, `privacy`), plus the header, hero and footer.
+- `styles.css` — the Lavender Minimalism design using your exact palette, Georgia headings with system sans body text, both Light and Dark Lavender themes, rounded cards, a timeline for education, and full responsive breakpoints down to 375px with no horizontal scrolling.
+- `translations.js` — complete Kazakh, Russian and English content, including the localized name (Едіге / Едиге / Yedige), navigation labels, page titles and metadata, all stored separately from the markup.
+- `app.js` — language switching, theme toggle, mobile menu and scroll-reveal behavior.
+
+**Functionality implemented**
+- KK / RU / EN buttons (with the required test markers) translate all visible text, buttons, accessibility labels, the page title and meta description, and update the HTML language attribute. The current section stays in view when switching.
+- A sun/moon theme toggle (with its required marker) switches between Light and Dark Lavender using CSS variables, without touching the selected language. Both preferences are kept in memory for the session only — no cookies or storage.
+- The collapsible mobile menu (with its required marker) keeps language and theme controls reachable on small screens.
+- Original geometric SVG artwork throughout: a "Y" monogram with lavender orbits in the hero (no photo), icons for volleyball, football and learning, and five distinct project card icons.
+- The GitHub link and school link are HTTPS with secure rel attributes; no contact form, phone, email or other personal data is published. The university website card is labeled as an academic project, and the machine learning card as an educational prototype not for medical use.
+- Animations are subtle, fade sections in on scroll, and are fully disabled under prefers-reduced-motion. Focus indicators, skip link, ARIA labels and alt/aria text are in place.
+
+**Verification actually performed**
+- The project builds successfully with the Vite production build (all four files compile without errors).
+- I reviewed the code against each automated-grading requirement (test markers, section markers, UTF-8, viewport tag).
+- I did not run browser or 375px visual testing myself, as this environment has no browser — layout rules are implemented in CSS but a quick visual check in your preview is worthwhile.
+
+**Known limitations**
+- Language and theme reset to English + Light after a full page reload, by design (session-only memory).
+- The deployable files are the four root files (`index.html`, `styles.css`, `translations.js`, `app.js`) — upload those directly to your InfinityFree htdocs; the `dist` folder and Vite config are only for the preview and can be ignored.
