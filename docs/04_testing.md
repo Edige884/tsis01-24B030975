@@ -430,3 +430,75 @@ Remaining verification:
 - Independent user testing after deployment.
 - Public HTTPS website testing.
 - Final release verification.
+
+## T7 — Post-refactoring regression testing
+
+Date: 2026-12-06
+
+Refactoring changes:
+- Introduced a reusable translateElements function.
+- Centralized mobile menu state management.
+- Introduced DEFAULT_THEME constant.
+- Introduced SECTION_SCROLL_OFFSET constant.
+
+Automated regression testing:
+- Total checks: 17
+- PASS: 17
+- FAIL: 0
+
+Student-reported manual regression testing:
+- Three-language switching: PASS
+- Localized content and controls: PASS
+- Current section preservation: PASS
+- Theme switching: PASS
+- Language preservation: PASS
+- Mobile menu opening and closing: PASS
+- Menu navigation: PASS
+- Escape key behavior: PASS
+- Repeated scroll animations: PASS
+- Console error inspection: PASS
+
+No regressions were detected within the tested scope.
+
+Evidence:
+- docs/evidence/50_refactoring_automated_tests.png
+- docs/evidence/51_refactoring_mobile_menu.png
+
+
+## T7 — Post-review verification
+
+Date: 2026-12-06
+
+The student implemented and verified three accepted
+AI recommendations and one corrected recommendation.
+
+One recommendation concerning persistent browser
+storage was rejected with documented justification.
+
+Verification results:
+- Post-refactoring automated tests: 17/17 PASS.
+- Post-refactoring manual tests: 10/10 PASS.
+- Keyboard focus restoration: PASS.
+- Dark theme tag contrast: PASS.
+- Lighthouse dark theme snapshot: 24/24.
+- Post-review automated regression: 17/17 PASS.
+
+Updated test record summary:
+- Total records: 32.
+- PASS: 30.
+- Historical FAIL: 2.
+- Acceptance criteria coverage: 9/9.
+
+Both historical defects were corrected and retested.
+
+Evidence:
+- docs/evidence/50_refactoring_automated_tests.png
+- docs/evidence/51_refactoring_mobile_menu.png
+- docs/evidence/52_keyboard_focus_fixed.png
+- docs/evidence/53_dark_tag_contrast_fixed.png
+- docs/evidence/54_post_review_regression.png
+
+Remaining verification:
+- Independent user testing.
+- Public HTTPS website testing.
+- Final release verification.

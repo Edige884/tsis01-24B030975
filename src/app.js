@@ -4,9 +4,11 @@ const html = document.documentElement;
 const LANGUAGES = ["kk", "ru", "en"];
 const DEFAULT_LANG = "en";
 const THEMES = ["light", "dark"];
+const DEFAULT_THEME = "light";
+const SECTION_SCROLL_OFFSET = 140;
 
 let currentLang = DEFAULT_LANG;
-let currentTheme = "light";
+let currentTheme = DEFAULT_THEME;
 
 /* ---------- Language ---------- */
 
@@ -20,6 +22,15 @@ function lookup(lang, path) {
   return path.split(".").reduce((obj, key) => (obj ? obj[key] : undefined), translations[lang]);
 }
 
+function translateElements(lang, attribute, update) {
+  document.querySelectorAll(`[${attribute}]`).forEach((el) => {
+    const value = lookup(lang, el.getAttribute(attribute));
+    if (typeof value === "string") {
+      update(el, value);
+    }
+  });
+}
+
 function applyLanguage(lang) {
   if (!LANGUAGES.includes(lang)) {
     lang = DEFAULT_LANG;
@@ -28,30 +39,19 @@ function applyLanguage(lang) {
   html.lang = lang;
   html.dir = "ltr";
 
-  document.querySelectorAll("[data-i18n]").forEach((el) => {
-    setText(el, lookup(lang, el.getAttribute("data-i18n")));
+  translateElements(lang, "data-i18n", setText);
+
+  translateElements(lang, "data-i18n-title", (el, value) => {
+    el.textContent = value;
+    document.title = value;
   });
 
-  document.querySelectorAll("[data-i18n-title]").forEach((el) => {
-    const value = lookup(lang, el.getAttribute("data-i18n-title"));
-    if (typeof value === "string") {
-      el.textContent = value;
-      document.title = value;
-    }
+  translateElements(lang, "data-i18n-description", (el, value) => {
+    el.setAttribute("content", value);
   });
 
-  document.querySelectorAll("[data-i18n-description]").forEach((el) => {
-    const value = lookup(lang, el.getAttribute("data-i18n-description"));
-    if (typeof value === "string") {
-      el.setAttribute("content", value);
-    }
-  });
-
-  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
-    const value = lookup(lang, el.getAttribute("data-i18n-aria"));
-    if (typeof value === "string") {
-      el.setAttribute("aria-label", value);
-    }
+  translateElements(lang, "data-i18n-aria", (el, value) => {
+    el.setAttribute("aria-label", value);
   });
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -76,7 +76,7 @@ function prefersReducedMotion() {
 
 function getCurrentSection() {
   const sections = Array.from(document.querySelectorAll("main section[id]"));
-  const scrollPos = window.scrollY + 140;
+  const scrollPos = window.scrollY + SECTION_SCROLL_OFFSET;
   let current = sections[0];
   for (const section of sections) {
     if (section.offsetTop <= scrollPos) {
@@ -103,7 +103,7 @@ function applyThemeLabel() {
 
 function applyTheme(theme) {
   if (!THEMES.includes(theme)) {
-    theme = "light";
+    theme = DEFAULT_THEME;
   }
   currentTheme = theme;
   html.setAttribute("data-theme", theme);
@@ -124,17 +124,17 @@ function setupMobileMenu() {
   const nav = document.getElementById("site-nav");
   if (!menuBtn || !nav) return;
 
-  const closeMenu = () => {
-    menuBtn.setAttribute("aria-expanded", "false");
-    nav.classList.remove("is-open");
+  const setMenuOpen = (isOpen) => {
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    nav.classList.toggle("is-open", isOpen);
     updateMenuLabel();
   };
 
+  const closeMenu = () => setMenuOpen(false);
+
   menuBtn.addEventListener("click", () => {
     const isOpen = menuBtn.getAttribute("aria-expanded") === "true";
-    menuBtn.setAttribute("aria-expanded", isOpen ? "false" : "true");
-    nav.classList.toggle("is-open", !isOpen);
-    updateMenuLabel();
+    setMenuOpen(!isOpen);
   });
 
   nav.addEventListener("click", (event) => {
@@ -144,8 +144,11 @@ function setupMobileMenu() {
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
+    const isOpen = menuBtn.getAttribute("aria-expanded") === "true";
+
+    if (event.key === "Escape" && isOpen) {
       closeMenu();
+      menuBtn.focus();
     }
   });
 }
@@ -186,7 +189,7 @@ function init() {
   });
 
   applyLanguage(DEFAULT_LANG);
-  applyTheme("light");
+  applyTheme(DEFAULT_THEME);
   setupMobileMenu();
   setupReveal();
 }

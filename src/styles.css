@@ -535,6 +535,11 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-bottom: 10px;
 }
 
+/* R-04: Improve dark theme tag contrast */
+:root[data-theme="dark"] .tag:not(.tag-accent) {
+  color: var(--soft-lavender);
+}
+
 .tag-accent {
   color: #FFFFFF;
   background: var(--deep-violet);

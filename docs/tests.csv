@@ -27,3 +27,7 @@ T-25,,regression,Repeat dark theme Snapshot after BUG-06 correction,All accessib
 T-26,,dependability,Reload website with browser cache disabled,All required resources load successfully,Four required resources returned HTTP 200,PASS,2026-12-06,docs/evidence/48_asset_loading.png,
 T-27,,error handling,Disable JavaScript and reload website,Basic content and styling remain available,Static content and CSS remained available,PASS,2026-12-06,docs/evidence/49_javascript_disabled.png,
 T-28,,security,Scan available local Git history for secrets,No matching credential patterns,All four pattern checks passed,PASS,2026-12-06,docs/evidence/47_git_history_security.png,
+T-29,,regression,Repeat automated checks after refactoring,All 17 automated checks pass,17 PASS and 0 FAIL,PASS,2026-12-06,docs/evidence/50_refactoring_automated_tests.png,Translation and menu refactoring verified
+T-30,,accessibility,Close mobile menu using Escape,Menu closes and keyboard focus returns to menu button,Menu closed and focus restored,PASS,2026-12-06,docs/evidence/52_keyboard_focus_fixed.png,R-03 implemented
+T-31,,accessibility,Check dark theme tag contrast and Lighthouse snapshot,Improved tag contrast without changing accent tags,Corrected tag colors and Lighthouse 24/24,PASS,2026-12-06,docs/evidence/53_dark_tag_contrast_fixed.png,R-04 implemented with targeted CSS rule
+T-32,,regression,Run automated checks after AI review changes,All 17 automated checks pass,17 PASS and 0 FAIL,PASS,2026-12-06,docs/evidence/54_post_review_regression.png,Post-review regression verified
