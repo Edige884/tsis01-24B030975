@@ -118,3 +118,34 @@ Evidence:
 
 Further mobile, accessibility, browser compatibility
 and deployed-site testing will be documented separately.
+
+## T5 - Three-language experience
+
+Date: 2026-12-06
+Environment: Safari, macOS, localhost.
+Tester: Student.
+
+| Verification | Expected result | Actual result | Status |
+|---|---|---|---|
+| Kazakh language | Complete Kazakh content | Kazakh content displayed | PASS |
+| Russian language | Complete Russian content | Russian content displayed | PASS |
+| English language | Complete English content | English content displayed | PASS |
+| HTML lang attribute | kk, ru, en | Correct value for each language | PASS |
+| Page title | Localized page title | Title changes with language | PASS |
+| Character encoding | Correct Cyrillic and Kazakh characters | Characters displayed correctly | PASS |
+| Navigation and buttons | Localized interface | Interface translated | PASS |
+| Section preservation | Current section remains visible | Projects section preserved | PASS |
+| Header consistency | Controls remain on the right | Consistent layout across languages | PASS |
+
+The multilingual interface was manually reviewed.
+Language attributes and page titles were checked
+using the Safari JavaScript Console.
+
+Evidence:
+- docs/evidence/23_translation_kk.png
+- docs/evidence/24_translation_ru.png
+- docs/evidence/25_translation_en.png
+- docs/evidence/26_language_section_preserved.png
+
+Deployed-site language verification will be performed
+after deployment to InfinityFree.
