@@ -149,3 +149,51 @@ Evidence:
 
 Deployed-site language verification will be performed
 after deployment to InfinityFree.
+
+### BUG-05 - Russian mobile hero buttons break layout at 375px
+
+Date: 2026-12-06
+Environment: Safari Responsive Design Mode, 375x812, localhost.
+
+Expected result:
+Hero action buttons should remain aligned and readable
+on the mobile layout in all three languages.
+
+Actual result:
+In the Russian version, the hero buttons shift and the
+layout becomes inconsistent. Kazakh and English remain
+visually correct at the same width.
+
+Status: FAIL
+
+Severity: Medium
+
+Possible cause:
+Russian button labels are longer and exceed the space
+available in the mobile hero actions container.
+
+Evidence:
+- docs/evidence/27_mobile_ru_buttons_bug.png
+- docs/evidence/28_mobile_kk_reference.png
+- docs/evidence/29_mobile_en_reference.png
+
+### BUG-05 - Correction and regression testing
+
+Date: 2026-12-06
+Environment: Safari, macOS, 375x812 viewport.
+
+Correction:
+Replaced the mobile hero actions layout with a
+two-column CSS grid and shortened the Russian
+project button label.
+
+Actual result:
+Both buttons are aligned in a single row.
+Kazakh and English layouts remain functional.
+No horizontal overflow was detected after correction.
+
+Result: PASS
+Status: Closed.
+
+Evidence:
+- docs/evidence/34_mobile_ru_fixed.png
