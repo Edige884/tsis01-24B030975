@@ -167,6 +167,11 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-bottom: 8px;
 }
 
+/* BUG-06: Dark theme contrast fix */
+:root[data-theme="dark"] .eyebrow {
+  color: var(--soft-lavender);
+}
+
 .section-subtitle {
   color: var(--color-text-soft);
   margin: 0;

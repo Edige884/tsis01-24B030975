@@ -1,1 +1,29 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,Select KK and inspect content and metadata,Kazakh content and html lang=kk,Kazakh content and language attribute displayed correctly,PASS,2026-12-06,docs/evidence/23_translation_kk.png,
+T-02,AC-01,language,Select RU and inspect content and metadata,Russian content and html lang=ru,Russian content and language attribute displayed correctly,PASS,2026-12-06,docs/evidence/24_translation_ru.png,
+T-03,AC-01,language,Select EN and inspect content and metadata,English content and html lang=en,English content and language attribute displayed correctly,PASS,2026-12-06,docs/evidence/25_translation_en.png,
+T-04,AC-02,navigation,Navigate through the eight required sections,Correct sections become visible,Navigation works and required section markers are present,PASS,2026-12-06,docs/evidence/42_automated_tests.png,
+T-05,AC-03,content,Open introduction education and subjects,Academic background and subjects are displayed,University major previous education and subjects displayed,PASS,2026-12-06,docs/04_testing.md,
+T-06,AC-04,content,Open activities section,Interests and activities are displayed,Volleyball football and learning interests displayed,PASS,2026-12-06,docs/evidence/37_reduced_motion.png,
+T-07,AC-05,content,Open projects and inspect project descriptions,Five project categories and descriptions displayed,All five project categories displayed,PASS,2026-12-06,docs/04_testing.md,
+T-08,AC-06,content,Navigate to future plans,Study and career goals displayed,Future study plans and language learning goals displayed,PASS,2026-12-06,docs/04_testing.md,
+T-09,AC-07,links,Open professional GitHub link,Intended HTTPS destination opens,GitHub profile opens through HTTPS,PASS,2026-12-06,docs/04_testing.md,
+T-10,AC-08,privacy,Inspect privacy statement in all languages,Clear localized privacy statement,Privacy statement available in KK RU and EN,PASS,2026-12-06,docs/04_testing.md,
+T-11,AC-09,theme,Switch between light and dark themes,Theme changes without resetting language or content,Theme switching works and language is preserved,PASS,2026-12-06,docs/evidence/22_dark_theme_fixed.png,
+T-12,,responsive,Test viewport width of 375px in all languages,No horizontal overflow,Viewport and document widths match,PASS,2026-12-06,docs/evidence/33_mobile_overflow_test.png,
+T-13,,mobile,Open and close the mobile navigation menu,Menu opens closes and permits navigation,Mobile navigation works,PASS,2026-12-06,docs/evidence/30_mobile_menu.png,
+T-14,AC-01,regression,Switch languages while viewing Projects,Current section is preserved,Projects section remains visible,PASS,2026-12-06,docs/evidence/26_language_section_preserved.png,
+T-15,,accessibility,Navigate using keyboard controls,Interactive elements receive keyboard focus,Interactive elements are accessible through keyboard navigation,PASS,2026-12-06,docs/evidence/35_keyboard_accessibility.png,
+T-16,,accessibility,Inspect semantic HTML and accessible labels,Valid landmarks headings and button labels,All nine basic accessibility checks passed,PASS,2026-12-06,docs/evidence/36_accessibility_console.png,
+T-17,,accessibility,Enable reduced-motion emulation in Chrome,Animations are disabled and content remains visible,Reduced motion detected and content remains visible,PASS,2026-12-06,docs/evidence/37_reduced_motion.png,
+T-18,,security,Inspect forms cookies storage and insecure resources,No data collection or insecure resources detected,All eight checks passed in a private browser session,PASS,2026-12-06,docs/evidence/40_security_console.png,
+T-19,,security,Scan website source files for credential patterns,No matching secrets or insecure resources,Five files scanned and four checks passed,PASS,2026-12-06,docs/evidence/41_security_source_check.png,
+T-20,,automated,Run automated_checks.js at 375px viewport,All seventeen automated checks pass,17 PASS and 0 FAIL,PASS,2026-12-06,docs/evidence/42_automated_tests.png,
+T-21,,responsive,Inspect original Russian hero buttons at 375px,Both buttons remain aligned in one row,Russian buttons wrap onto separate rows,FAIL,2026-12-06,docs/evidence/27_mobile_ru_buttons_bug.png,BUG-05: CSS grid and shorter Russian button label
+T-22,,regression,Retest Russian mobile hero buttons after correction,Both buttons remain aligned in one row,Both buttons correctly aligned at 375px,PASS,2026-12-06,docs/evidence/34_mobile_ru_fixed.png,BUG-05 resolved
+T-23,,accessibility,Run Lighthouse light theme Navigation audit,No automated accessibility failures,Accessibility score 100/100,PASS,2026-12-06,docs/evidence/44_accessibility_lighthouse_light.png,
+T-24,,accessibility,Run Lighthouse dark theme Snapshot audit,No contrast failures,23/24 checks passed; eyebrow contrast failed,FAIL,2026-12-06,docs/evidence/45_accessibility_lighthouse_dark.png,BUG-06: dark theme eyebrow color correction
+T-25,,regression,Repeat dark theme Snapshot after BUG-06 correction,All accessibility checks pass,24/24 checks passed,PASS,2026-12-06,docs/evidence/46_accessibility_lighthouse_dark_fixed.png,BUG-06 resolved
+T-26,,dependability,Reload website with browser cache disabled,All required resources load successfully,Four required resources returned HTTP 200,PASS,2026-12-06,docs/evidence/48_asset_loading.png,
+T-27,,error handling,Disable JavaScript and reload website,Basic content and styling remain available,Static content and CSS remained available,PASS,2026-12-06,docs/evidence/49_javascript_disabled.png,
+T-28,,security,Scan available local Git history for secrets,No matching credential patterns,All four pattern checks passed,PASS,2026-12-06,docs/evidence/47_git_history_security.png,
